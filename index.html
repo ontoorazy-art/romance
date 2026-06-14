@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hearts"></div>
+<div class="card">
+<h1>❤️ Untuk MBG (MyBiniGw) ❤️</h1>
+<p class="subtitle">aduhai cantiknyoo.</p>
+
+<div class="slider">
+  <img src="dandnda.jpg" class="slide active">
+  <img src="dsdadada.jpg" class="slide">
+  <img src="1jfjfjf.jpg" class="slide">
+</div>
+
+<div class="buttons">
+<button onclick="prevSlide()">⬅️</button>
+<button onclick="nextSlide()">➡️</button>
+</div>
+
+<button onclick="document.getElementById('music').play()">🎵 Putar Musik</button>
+<button onclick="openLetter()">💌 Buka Surat</button>
+
+<div id="letter"></div>
+
+<audio id="music" loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
